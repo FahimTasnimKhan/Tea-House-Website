@@ -1,6 +1,15 @@
+/* General */
 .manrope-normal {
   font-family: "Manrope", sans-serif;
   font-optical-sizing: auto;
-  font-weight: 400;
+
   font-style: normal;
+}
+
+.footer_parent {
+  background: linear-gradient(
+    270deg,
+    rgba(255, 0, 0, 0.1),
+    rgba(255, 137.00003051757812, 55.999996185302734, 0.1) 100%
+  );
 }
